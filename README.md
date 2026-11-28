@@ -65,7 +65,7 @@
 
 | Путь | Описание |
 |---|---|
-| `report/WB_operational_analytics.pbix` | Отчёт Power BI |
+| `Сычев_Тестовое 3.pbix` | Отчёт Power BI |
 | `docs/measures.md` | DAX-меры отчёта |
 | `screenshots/` | Скриншоты страниц отчёта |
 
